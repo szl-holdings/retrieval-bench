@@ -15,3 +15,10 @@ This repository owns retrieval-plane benchmark code, receipts, and fail-closed v
 ## Evidence honesty
 
 Admitted `MEASURED` claims require a non-genesis receipt in the hash chain. Genesis `BLOCKED` is not a leaderboard. Do not publish stub metrics.
+
+## Reporting a Vulnerability
+
+Report suspected vulnerabilities privately to security@szlholdings.com,
+or via the GitHub private advisory form:
+
+https://github.com/szl-holdings/retrieval-bench/security/advisories/new
