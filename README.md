@@ -15,6 +15,10 @@
 
 Retrieval benchmark source, receipt verification, and evidence plumbing for the SZL stack — including the **multivector** lane.
 
+## Scope and data boundary
+
+A repository-wide non-clinical, no-patient-data, no-PHI, or synthetic-only boundary is UNKNOWN because the excerpt does not state one. `evidence/eclipse-native-repaired-20260905.json` is a local synthetic verifier-control artifact, not benchmark evidence.
+
 ## What this is
 
 This repository owns retrieval-plane benchmark code, retrieval receipts, and their fail-closed verifier. It supports dense, sparse, rerank, hybrid, and multivector (ColBERT-style late-interaction) evaluation paths without turning implementation support or fixture controls into measured production claims.
@@ -56,6 +60,15 @@ Configure each service's final request URL, including `/v1/embeddings` or `/rera
 `python/szl_prisca_router` emits Soft Shield mouth proposals (`PROPOSAL_ONLY`). Router win claims stay `NOT_CLAIMED` until cost-aware route traces are MEASURED; the sparse BM25 seed receipt does not promote the router.
 
 Estate on Hugging Face: models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) org.
+
+## What this is NOT
+
+- This repository is not evidence of measured performance for larger corpora or dense, hybrid, and rerank lanes; those claims remain unclaimed until their own MEASURED receipts land.
+- It is not evidence of measured multivector performance; that claim requires an admitted receipt.
+- It is not evidence of measured parity or superiority based on implementation availability alone.
+- The local synthetic verifier-control artifact is not benchmark evidence or measured production performance.
+- The receipt chain is not independently signed or hardware-authenticated; it is tamper-evident but unsigned and proves continuity and integrity, not signer or hardware identity.
+- Receipt admission checks do not validate the truth of caller-supplied measurements; they validate structure and integrity.
 
 ## License
 
